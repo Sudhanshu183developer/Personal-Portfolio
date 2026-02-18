@@ -1,0 +1,16 @@
+[
+  {
+    "id": 1,
+    "title": "Awesome App",
+    "summary": "A full-stack app built with React and Express.",
+    "tags": ["React", "Express", "Node"],
+    "link": "https://example.com"
+  },
+  {
+    "id": 2,
+    "title": "Portfolio Website",
+    "summary": "Personal portfolio showcasing projects and blog posts.",
+    "tags": ["UI/UX", "Vite", "Design"],
+    "link": "https://example.com/portfolio"
+  }
+]
